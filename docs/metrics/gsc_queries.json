@@ -1,30 +1,12 @@
 [
   {
-    "query": "シニアの目元を拭くケア用品の違い",
-    "page": "https://seniorpet-life.com/posts/rougan-rouneko-namidayake-mekuso-care/",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 6,
-    "period_start": "2026-10-28",
-    "period_end": "2026-11-25"
-  },
-  {
-    "query": "シニア犬 目元ケア 拭き取り用品",
-    "page": "https://seniorpet-life.com/posts/rougan-rouneko-namidayake-mekuso-care/",
-    "clicks": 0,
-    "impressions": 4,
-    "position": 5,
-    "period_start": "2026-10-28",
-    "period_end": "2026-11-25"
-  },
-  {
     "query": "円形サークル 老犬",
     "page": "https://seniorpet-life.com/posts/rougan-haikai-enkei-circle/",
     "clicks": 0,
     "impressions": 8,
     "position": 9.1,
-    "period_start": "2026-10-28",
-    "period_end": "2026-11-25"
+    "period_start": "2026-10-29",
+    "period_end": "2026-11-26"
   },
   {
     "query": "犬 バランスボール 代用",
@@ -32,8 +14,17 @@
     "clicks": 0,
     "impressions": 1,
     "position": 9,
-    "period_start": "2026-10-28",
-    "period_end": "2026-11-25"
+    "period_start": "2026-10-29",
+    "period_end": "2026-11-26"
+  },
+  {
+    "query": "猫 保険 高齢",
+    "page": "https://seniorpet-life.com/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 26,
+    "period_start": "2026-10-29",
+    "period_end": "2026-11-26"
   },
   {
     "query": "盲目",
@@ -41,8 +32,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 1,
-    "period_start": "2026-10-28",
-    "period_end": "2026-11-25"
+    "period_start": "2026-10-29",
+    "period_end": "2026-11-26"
   },
   {
     "query": "老犬 円形サークル",
@@ -50,7 +41,7 @@
     "clicks": 0,
     "impressions": 3,
     "position": 9.7,
-    "period_start": "2026-10-28",
-    "period_end": "2026-11-25"
+    "period_start": "2026-10-29",
+    "period_end": "2026-11-26"
   }
 ]
