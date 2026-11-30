@@ -1,21 +1,21 @@
 [
   {
+    "query": "犬 バランスボール 代用",
+    "page": "https://seniorpet-life.com/posts/rougan-kinryoku-iji-undou/",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 9,
+    "period_start": "2026-10-31",
+    "period_end": "2026-11-28"
+  },
+  {
     "query": "円形サークル 老犬",
     "page": "https://seniorpet-life.com/posts/rougan-haikai-enkei-circle/",
     "clicks": 0,
     "impressions": 8,
     "position": 9.1,
-    "period_start": "2026-10-30",
-    "period_end": "2026-11-27"
-  },
-  {
-    "query": "犬 バランスボール 代用",
-    "page": "https://seniorpet-life.com/posts/rougan-kinryoku-iji-undou/",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 9,
-    "period_start": "2026-10-30",
-    "period_end": "2026-11-27"
+    "period_start": "2026-10-31",
+    "period_end": "2026-11-28"
   },
   {
     "query": "猫 保険 高齢",
@@ -23,8 +23,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 26,
-    "period_start": "2026-10-30",
-    "period_end": "2026-11-27"
+    "period_start": "2026-10-31",
+    "period_end": "2026-11-28"
   },
   {
     "query": "盲目",
@@ -32,16 +32,16 @@
     "clicks": 0,
     "impressions": 1,
     "position": 1,
-    "period_start": "2026-10-30",
-    "period_end": "2026-11-27"
+    "period_start": "2026-10-31",
+    "period_end": "2026-11-28"
   },
   {
     "query": "老犬 円形サークル",
     "page": "https://seniorpet-life.com/posts/rougan-haikai-enkei-circle/",
     "clicks": 0,
-    "impressions": 3,
-    "position": 9.7,
-    "period_start": "2026-10-30",
-    "period_end": "2026-11-27"
+    "impressions": 4,
+    "position": 9.2,
+    "period_start": "2026-10-31",
+    "period_end": "2026-11-28"
   }
 ]
