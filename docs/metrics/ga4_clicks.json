@@ -3,128 +3,144 @@
     "article": "/",
     "source": "(direct)",
     "affiliate_clicks": 0,
-    "sessions": 11,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "sessions": 12,
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/",
     "source": "secure.moshimo.com",
     "affiliate_clicks": 0,
     "sessions": 2,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/category/body-care/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/category/home-environment/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/category/mobility/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-haikai-enkei-circle/",
     "source": "google",
     "affiliate_clicks": 3,
     "sessions": 2,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-kaigo-koshi-futan-keigen/",
     "source": "google",
     "affiliate_clicks": 2,
     "sessions": 2,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
+  },
+  {
+    "article": "/posts/rougan-kaigo-koshi-futan-keigen/",
+    "source": "yahoo",
+    "affiliate_clicks": 2,
+    "sessions": 1,
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-kinryoku-iji-undou/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-rouneko-hana-hiji-kasakasa-care/",
     "source": "google",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-rouneko-massage-kekkou-care/",
     "source": "service.smt.docomo.ne.jp",
     "affiliate_clicks": 1,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-rouneko-sosou-taisaku/",
     "source": "google",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
+  },
+  {
+    "article": "/posts/rougan-rouneko-touyaku-hojo-guzzu/",
+    "source": "google",
+    "affiliate_clicks": 2,
+    "sessions": 1,
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-rouneko-undoubusoku-shitsunai-asobi/",
     "source": "google",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rougan-yonaki-boon-taisaku/",
     "source": "google",
     "affiliate_clicks": 1,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/rouneko-kezukuroi-care/",
     "source": "google",
     "affiliate_clicks": 2,
     "sessions": 2,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/senior-pet-nedoko-bed-erabikata/",
     "source": "yahoo",
     "affiliate_clicks": 1,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/senior-pet-tsuuin-carry-erabikata/",
     "source": "google",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   }
 ]
