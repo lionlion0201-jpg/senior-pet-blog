@@ -25,6 +25,14 @@
 {% if site.gaId %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaId }}"></script>
 <script>
+// 自分のアクセスを計測から外す(2026-12-05)。各ブラウザで一度だけ URL の末尾に ?notrack=1 を付けて開くと、
+// そのブラウザからの訪問とクリックは GA4 に送られなくなる。?notrack=0 で元に戻す。
+try {
+  var qs = location.search;
+  if (qs.indexOf('notrack=1') > -1) localStorage.setItem('ga_optout', '1');
+  if (qs.indexOf('notrack=0') > -1) localStorage.removeItem('ga_optout');
+  if (localStorage.getItem('ga_optout') === '1') window['ga-disable-{{ site.gaId }}'] = true;
+} catch (e) {}
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
