@@ -73,6 +73,13 @@ updated: 2026-11-10
 <br><a class="button" href="https://af.moshimo.com/af/c/click?a_id=5841070&p_id=7748&pc_id=22462&pl_id=96577" rel="nofollow sponsored">ドッグフード工房を見る →</a>
 </div>
 
+海外産のフードも候補に入れる場合は、オーストラリア産の「アラート(ALERT)」シリーズがあります。ここでは輸入元のイエローキャップが公開している情報をもとに紹介します。保存料・着色料・香料を使わず、羊肉を中心に牛肉・鶏肉を合わせたドライフードで、カロリーと脂肪を抑えた「ニュービーフ」も用意されています。体重が増えやすくなったシニア犬では、こうした種類を選べるかどうかも確認しておきたい点です。2kgのお試しサイズは透明の袋で届く(中身は通常品と同じ)と案内されています。定期便は解約するまで続き、受付の人数にも限りがあるため、申し込む前に公式ページで条件を確認しましょう。
+
+<div class="cta-box">
+<strong>海外産の無添加フードを比べたい場合に:</strong> 羊肉が中心のオーストラリア産ドライフード。脂肪を抑えた種類もある
+<br><a class="button" href="https://af.moshimo.com/af/c/click?a_id=5961837&p_id=7618&pc_id=22015&pl_id=95115" rel="nofollow sponsored" referrerpolicy="no-referrer-when-downgrade" attributionsrc>アラート(イエローキャップ)を見る →</a><img src="https://i.moshimo.com/af/i/impression?a_id=5961837&p_id=7618&pc_id=22015&pl_id=95115" width="1" height="1" style="border:none;" loading="lazy" alt="">
+</div>
+
 ## フードを切り替えるときの注意点
 
 - **少しずつ混ぜて切り替える**: いきなり全部を新しいフードに替えると、お腹の調子を崩すことがあります。今のフードに新しいフードを少しずつ混ぜ、1週間から10日ほどかけて割合を増やしていくのが一般的です
