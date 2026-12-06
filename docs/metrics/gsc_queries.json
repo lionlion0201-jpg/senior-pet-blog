@@ -5,8 +5,8 @@
     "clicks": 1,
     "impressions": 3,
     "position": 9.3,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "シニア ペット",
@@ -14,8 +14,8 @@
     "clicks": 0,
     "impressions": 2,
     "position": 71.5,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "ペット保険 老犬",
@@ -23,8 +23,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 21,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "円形サークル 老犬",
@@ -32,8 +32,8 @@
     "clicks": 0,
     "impressions": 9,
     "position": 9.1,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "犬 が くるくる 回る の を 止める 方法",
@@ -41,17 +41,26 @@
     "clicks": 0,
     "impressions": 1,
     "position": 77,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "犬 保険 シニア",
     "page": "https://seniorpet-life.com/",
     "clicks": 0,
-    "impressions": 4,
-    "position": 32.5,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "impressions": 6,
+    "position": 31.2,
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
+  },
+  {
+    "query": "猫 保険 シニア",
+    "page": "https://seniorpet-life.com/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 83,
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "猫 保険 高齢",
@@ -59,8 +68,8 @@
     "clicks": 0,
     "impressions": 2,
     "position": 28,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "盲目",
@@ -68,8 +77,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 1,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   },
   {
     "query": "老犬 円形サークル",
@@ -77,7 +86,7 @@
     "clicks": 0,
     "impressions": 9,
     "position": 9.6,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-03"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-04"
   }
 ]
