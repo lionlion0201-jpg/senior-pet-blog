@@ -5,8 +5,17 @@
     "clicks": 1,
     "impressions": 3,
     "position": 9.3,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
+  },
+  {
+    "query": "老犬 サークルクッション",
+    "page": "https://seniorpet-life.com/posts/rougan-haikai-enkei-circle/",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 9,
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "シニア ペット",
@@ -14,8 +23,8 @@
     "clicks": 0,
     "impressions": 2,
     "position": 71.5,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "シニア犬 ペット保険",
@@ -23,17 +32,17 @@
     "clicks": 0,
     "impressions": 1,
     "position": 23,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "ペット保険 シニア",
     "page": "https://seniorpet-life.com/",
     "clicks": 0,
-    "impressions": 2,
-    "position": 33,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "impressions": 3,
+    "position": 37.3,
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "ペット保険 老犬",
@@ -41,17 +50,17 @@
     "clicks": 0,
     "impressions": 1,
     "position": 21,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "ペット保険 高齢",
     "page": "https://seniorpet-life.com/",
     "clicks": 0,
-    "impressions": 2,
-    "position": 31,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "impressions": 3,
+    "position": 33,
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "円形サークル 老犬",
@@ -59,8 +68,8 @@
     "clicks": 0,
     "impressions": 9,
     "position": 9.1,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "犬 が くるくる 回る の を 止める 方法",
@@ -68,8 +77,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 77,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "犬 保険 シニア",
@@ -77,8 +86,8 @@
     "clicks": 0,
     "impressions": 7,
     "position": 30.9,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "犬 目 が 白い 老化",
@@ -86,8 +95,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 71,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "犬 薬 飲まない 老犬",
@@ -95,8 +104,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 65,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "犬薬飲まない老犬",
@@ -104,8 +113,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 65,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "猫 保険 シニア",
@@ -113,17 +122,26 @@
     "clicks": 0,
     "impressions": 2,
     "position": 54.5,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "猫 保険 高齢",
     "page": "https://seniorpet-life.com/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "position": 28,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
+  },
+  {
+    "query": "猫 水しか飲まない 余命",
+    "page": "https://seniorpet-life.com/posts/rougan-rouneko-mizu-nomanai/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 59,
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "猫 薬 飲まない 錠剤",
@@ -131,8 +149,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 65,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "猫 薬飲まない 錠剤",
@@ -140,8 +158,26 @@
     "clicks": 0,
     "impressions": 1,
     "position": 70,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
+  },
+  {
+    "query": "猫 隠れる",
+    "page": "https://seniorpet-life.com/posts/rouneko-kakureru-detekonai/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 56,
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
+  },
+  {
+    "query": "猫水しか飲まない余命",
+    "page": "https://seniorpet-life.com/posts/rougan-rouneko-mizu-nomanai/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 60,
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "猫薬飲まない錠剤",
@@ -149,8 +185,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 69,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "盲目",
@@ -158,17 +194,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 1,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
-  },
-  {
-    "query": "老犬 サークルクッション",
-    "page": "https://seniorpet-life.com/posts/rougan-haikai-enkei-circle/",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 7,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "老犬 ペット保険",
@@ -176,8 +203,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 21,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "老犬 円形サークル",
@@ -185,8 +212,8 @@
     "clicks": 0,
     "impressions": 9,
     "position": 9.6,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "老犬 夜泣き 対策グッズ",
@@ -194,8 +221,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 31,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "老犬 床 滑り止め",
@@ -203,8 +230,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 43,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   },
   {
     "query": "高齢猫 食べない 水は飲む",
@@ -212,7 +239,7 @@
     "clicks": 0,
     "impressions": 1,
     "position": 62,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-11"
   }
 ]
