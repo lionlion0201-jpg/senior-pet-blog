@@ -1,9 +1,12 @@
 {
-  "decided_at": "2026-12-13T00:26:27.679Z",
-  "file": "レビュー決定/JP/decisions_JP_261213.json",
+  "decided_at": "2026-12-26T02:20:53.464Z",
+  "file": "レビュー決定/JP/decisions_JP_261226.json",
   "approved": [
-    "rougan-manner-belt-erabikata",
-    "rougan-onaka-koshi-hiyasanai",
-    "rouneko-fuke-medatsu-care"
+    "rougan-hamigaki-iyagaru",
+    "rougan-rouneko-konagusuri-nomasekata",
+    "rougan-rouneko-seidenki-taisaku",
+    "rougan-sanpo-arukanai-cart",
+    "rougan-semai-sukima-hairikomu",
+    "rouneko-hige-asai-shokki"
   ]
 }
