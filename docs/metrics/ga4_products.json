@@ -54,5 +54,77 @@
     "affiliate_clicks": 1,
     "period_start": "2026-12-03",
     "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/fuyujitaku-boukan-taisaku/",
+    "dimension": "link_domain",
+    "value": "amazon.co.jp",
+    "link_text": "ペット用ヒーターを見る →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/rougan-haikai-enkei-circle/",
+    "dimension": "link_domain",
+    "value": "amazon.co.jp",
+    "link_text": "円形サークルを見る →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/rougan-haikai-enkei-circle/",
+    "dimension": "link_domain",
+    "value": "search.rakuten.co.jp",
+    "link_text": "楽天市場で探す →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/rougan-omutsu-kabure-care/",
+    "dimension": "link_domain",
+    "value": "search.rakuten.co.jp",
+    "link_text": "楽天市場で探す →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/rougan-rouneko-fuyu-tsuuin-samusa/",
+    "dimension": "link_domain",
+    "value": "amazon.co.jp",
+    "link_text": "キャリー用防寒カバーを見る →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/rougan-rouneko-kuchimawari-yodare-care/",
+    "dimension": "link_domain",
+    "value": "amazon.co.jp",
+    "link_text": "口まわり用ふきとりシートを見る →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/rougan-rouneko-touyaku-hojo-guzzu/",
+    "dimension": "link_domain",
+    "value": "amazon.co.jp",
+    "link_text": "ピルポケットを見る →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
+  },
+  {
+    "article": "/posts/senior-pet-tsuuin-carry-erabikata/",
+    "dimension": "link_domain",
+    "value": "amazon.co.jp",
+    "link_text": "通院用キャリーバッグを見る →",
+    "affiliate_clicks": 1,
+    "period_start": "2026-12-03",
+    "period_end": "2027-01-02"
   }
 ]

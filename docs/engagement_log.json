@@ -27442,5 +27442,65 @@
     "retweet_count": 0,
     "reply_count": 0,
     "quote_count": 0
+  },
+  {
+    "checked_at": "2027-01-02T19:24:12.119886+09:00",
+    "tweet_id": "2110955964580929574",
+    "article": "rougan-rouneko-food-hozon-kowake-guzzu",
+    "type": "hook",
+    "posted_date": "2026-10-16",
+    "impression_count": 2,
+    "like_count": 0,
+    "retweet_count": 0,
+    "reply_count": 0,
+    "quote_count": 0
+  },
+  {
+    "checked_at": "2027-01-02T19:24:12.119886+09:00",
+    "tweet_id": "2110955963012219015",
+    "article": "rougan-rouneko-food-hozon-kowake-guzzu",
+    "type": "cta",
+    "posted_date": "2026-10-16",
+    "impression_count": 3,
+    "like_count": 0,
+    "retweet_count": 0,
+    "reply_count": 0,
+    "quote_count": 0
+  },
+  {
+    "checked_at": "2027-01-02T19:24:12.119886+09:00",
+    "tweet_id": "2110596308570677419",
+    "article": "rougan-rouneko-cage-circle-minaoshi",
+    "type": "hook",
+    "posted_date": "2026-10-15",
+    "impression_count": 2,
+    "like_count": 0,
+    "retweet_count": 0,
+    "reply_count": 0,
+    "quote_count": 0
+  },
+  {
+    "checked_at": "2027-01-02T19:24:12.119886+09:00",
+    "tweet_id": "2110596307303940140",
+    "article": "rougan-rouneko-cage-circle-minaoshi",
+    "type": "cta",
+    "posted_date": "2026-10-15",
+    "impression_count": 3,
+    "like_count": 0,
+    "retweet_count": 0,
+    "reply_count": 0,
+    "quote_count": 0
+  },
+  {
+    "checked_at": "2027-01-02T19:24:12.119886+09:00",
+    "tweet_id": "2110236770499526752",
+    "article": "rougan-rouneko-namekowashi-kakimushiri-taisaku",
+    "type": "hook",
+    "posted_date": "2026-10-14",
+    "impression_count": 2,
+    "like_count": 0,
+    "retweet_count": 0,
+    "reply_count": 0,
+    "quote_count": 0
   }
 ]
