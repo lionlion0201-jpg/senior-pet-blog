@@ -111,6 +111,38 @@ def load_ga4_clicks():
     return agg
 
 
+def destination_name(domain):
+    """クリック先のドメインを、報酬の出どころの名前にする"""
+    if not domain or domain == "(not set)":
+        return "不明"
+    if domain == "amazon.co.jp" or domain.endswith(".amazon.co.jp"):
+        return "Amazon"
+    if domain == "rakuten.co.jp" or domain.endswith(".rakuten.co.jp"):
+        return "楽天市場"
+    return "もしもの提携案件など"
+
+
+def destination_section():
+    """アフィリエイトクリックの行き先(Amazon / 楽天 / 提携案件)。fetch_ga4.py の link_domain の行を使う"""
+    rows = [r for r in load_json(os.path.join(METRICS, "ga4_products.json"), None) or []
+            if r.get("dimension") == "link_domain"]
+    L = ["## クリック先の内訳(Amazon・楽天・提携案件)", ""]
+    if not rows:
+        return L + [f"{NA}(次回の夜の集計から入る)", ""]
+    total = defaultdict(int)
+    for r in rows:
+        total[destination_name(r["value"])] += r["affiliate_clicks"]
+    L += [f"期間: {rows[0]['period_start']}〜{rows[0]['period_end']}。Amazon の管理画面のクリック数は"
+          "実家の片付け相談室との合計なので、この表とは一致しない。", "",
+          "| クリック先 | クリック |", "|---|---:|"]
+    L += [f"| {k} | {v} |" for k, v in sorted(total.items(), key=lambda x: -x[1])]
+    L += ["", "| 記事 | クリック先 | 押されたボタン | クリック |", "|---|---|---|---:|"]
+    for r in sorted(rows, key=lambda r: (-r["affiliate_clicks"], r["article"])):
+        text = (r.get("link_text") or "-").replace("|", "/")
+        L.append(f"| {r['article']} | {destination_name(r['value'])} | {text} | {r['affiliate_clicks']} |")
+    return L + [""]
+
+
 # ---------------------------------------------------------------- 投稿の正規化
 def load_posts():
     """(site, posts, status) を返す。posts は 1投稿1行の dict のリスト。"""
@@ -357,6 +389,9 @@ def build(today):
         L.append("リンククリック(GA4)が取れていない間は、計測済み件数が目安に達しても型の優劣は結論しない"
                  "(インプレッション単体で型を評価しない)。")
         L.append("")
+
+    # --- クリック先の内訳
+    L += destination_section()
 
     # --- 検索(Search Console)
     L += gsc_section(arts)

@@ -10,6 +10,7 @@ build_digest.py はこのファイルを読んで、ファネル表の「リン�
 カスタムディメンション(customEvent:article 等)の登録状況に左右されないようにするため。
 商品単位の内訳(customEvent:link_target / customEvent:product)は、登録されていれば
 docs/metrics/ga4_products.json に追加で保存する。登録されていなければ飛ばす。
+クリック先の内訳(customEvent:link_domain)も同じファイルに保存し、digest.md の「クリック先の内訳」に使う。
 
 必要な設定(GitHub Actions):
   Secret   GA4_SA_KEY       サービスアカウントの JSON 鍵(中身まるごと)
@@ -136,6 +137,20 @@ def main():
                 products.append({"article": norm_path(path), "dimension": dim.split(":", 1)[1],
                                  "value": value, "affiliate_clicks": n,
                                  "period_start": start, "period_end": end})
+    # 4. クリック先(Amazon / 楽天 / 提携案件)の内訳。Amazon の管理画面の数字と突き合わせるため(2027-01-02 追加)
+    # dimension が "link_domain" の行は、上の link_target / product の行と同じクリックを別の切り口で
+    # 数えたもの。合計するときは dimension ごとに分ける(混ぜると二重に数える)。
+    try:
+        rows = run(client, prop, start, end, ["pagePath", "customEvent:link_domain", "customEvent:link_text"],
+                   "eventCount", event_name="affiliate_click")
+    except Exception as e:
+        rows = []
+        print(f"クリック先の内訳は取得できないので飛ばします: {str(e).splitlines()[0][:150]}")
+    for (path, domain, text), n in rows:
+        products.append({"article": norm_path(path), "dimension": "link_domain",
+                         "value": domain or "(not set)", "link_text": text, "affiliate_clicks": n,
+                         "period_start": start, "period_end": end})
+
     if products:
         with open(PRODUCTS_FILE, "w", encoding="utf-8") as f:
             json.dump(products, f, ensure_ascii=False, indent=2)
