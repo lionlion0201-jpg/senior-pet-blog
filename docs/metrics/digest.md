@@ -8,7 +8,7 @@
 
 | ソース | レコード数 | 対象投稿数 | 最終取得 |
 |---|---:|---:|---|
-| docs/engagement_log.json(Xメトリクス) | 2287 | 61 | 2027-01-02 05:38 |
+| docs/engagement_log.json(Xメトリクス) | 2292 | 61 | 2027-01-02 19:24 |
 | GA4 `affiliate_click` | あり | - | - |
 | Search Console | 80 | - | 2026-12-30 まで |
 
@@ -25,6 +25,26 @@
 | (比較対象外: リンク無し期) | 21 | - | - | 混ぜない |
 
 リンククリック(GA4)が取れていない間は、計測済み件数が目安に達しても型の優劣は結論しない(インプレッション単体で型を評価しない)。
+
+## クリック先の内訳(Amazon・楽天・提携案件)
+
+期間: 2026-12-03〜2027-01-02。Amazon の管理画面のクリック数は実家の片付け相談室との合計なので、この表とは一致しない。
+
+| クリック先 | クリック |
+|---|---:|
+| Amazon | 6 |
+| 楽天市場 | 2 |
+
+| 記事 | クリック先 | 押されたボタン | クリック |
+|---|---|---|---:|
+| /posts/fuyujitaku-boukan-taisaku/ | Amazon | ペット用ヒーターを見る → | 1 |
+| /posts/rougan-haikai-enkei-circle/ | Amazon | 円形サークルを見る → | 1 |
+| /posts/rougan-haikai-enkei-circle/ | 楽天市場 | 楽天市場で探す → | 1 |
+| /posts/rougan-omutsu-kabure-care/ | 楽天市場 | 楽天市場で探す → | 1 |
+| /posts/rougan-rouneko-fuyu-tsuuin-samusa/ | Amazon | キャリー用防寒カバーを見る → | 1 |
+| /posts/rougan-rouneko-kuchimawari-yodare-care/ | Amazon | 口まわり用ふきとりシートを見る → | 1 |
+| /posts/rougan-rouneko-touyaku-hojo-guzzu/ | Amazon | ピルポケットを見る → | 1 |
+| /posts/senior-pet-tsuuin-carry-erabikata/ | Amazon | 通院用キャリーバッグを見る → | 1 |
 
 ## 検索(Search Console)
 
