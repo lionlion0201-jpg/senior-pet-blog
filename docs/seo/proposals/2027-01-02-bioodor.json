@@ -1,0 +1,41 @@
+[
+  {
+    "id": "2027-01-02-5",
+    "slug": "rougan-omutsu-kabure-care",
+    "query": "(案件の掲載。検索語は狙わない)",
+    "reason": "企画室 2027-01-02 の決定1。提携中の消臭剤を、においの悩みと重なる記事で試す",
+    "changes": [
+      {
+        "file": "src/posts/rougan-omutsu-kabure-care.md",
+        "old": "使ったおむつのにおい対策は、[老犬・老猫のおむつ・ペットシーツのニオイが気になったら]({{ '/posts/rougan-rouneko-omutsu-shori-shoushuu-bukuro/' | url }})で紹介しています。\n{% endwhenPublished %}",
+        "new": "使ったおむつのにおい対策は、[老犬・老猫のおむつ・ペットシーツのニオイが気になったら]({{ '/posts/rougan-rouneko-omutsu-shori-shoushuu-bukuro/' | url }})で紹介しています。\n{% endwhenPublished %}\n\nおむつを替える場所や寝床の布ににおいが残るときは、香りで覆うのではなく、においの元に働きかけるとされる「バイオ消臭剤」を使う方法もあります。「bioodor for BELOVED PET」は、犬猫の排泄臭などを想定した製品で、ペットのベッドや毛布、トイレまわりに使えるとされています。ここでは販売元が公開している情報をもとに紹介します。\n\nお尻まわりやおむつの内側など、ペットの体には使わないでください。おむつかぶれをケアするためのものではありません。スプレーした場所は、十分に乾かしてからペットを戻しましょう。\n\n<div class=\"cta-box\">\n<strong>寝床や布に残るにおいに:</strong> 犬猫の排泄臭・獣臭を想定したバイオ消臭剤。体ではなく、布製品や空間に使う。\n<br><a class=\"button\" href=\"https://af.moshimo.com/af/c/click?a_id=5841072&p_id=6030&pc_id=16902&pl_id=96277\" rel=\"nofollow sponsored\">bioodor for BELOVED PETを見る →</a>\n</div>"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-6",
+    "slug": "rougan-manner-belt-erabikata",
+    "query": "(案件の掲載。検索語は狙わない)",
+    "reason": "企画室 2027-01-02 の決定1。提携中の消臭剤を、においの悩みと重なる記事で試す",
+    "changes": [
+      {
+        "file": "src/posts/rougan-manner-belt-erabikata.md",
+        "old": "## こんな場合は動物病院へ相談を\n\nおしっこの変化は、",
+        "new": "## 寝床やソファににおいが残るとき\n\n漏れたおしっこが寝床やソファにつくと、洗ったりふき取ったりしたあとも、においが気になることがあります。まずは汚れを落とし、それでも気になるときの選択肢のひとつが、微生物由来の技術を使った「バイオ消臭剤」です。\n\n「bioodor for BELOVED PET」は、犬猫の排泄臭や獣臭を想定した製品で、ペットのベッドや毛布、ソファなどの布製品に使えるとされています。ここでは販売元が公開している情報をもとに紹介します。ペットの体や、着けたままのマナーベルトには使わず、スプレーした場所は十分に乾かしてからペットを戻しましょう。\n\n<div class=\"cta-box\">\n<strong>布に残るにおいに:</strong> 犬猫の排泄臭・獣臭を想定したバイオ消臭剤。体ではなく、布製品や空間に使う。\n<br><a class=\"button\" href=\"https://af.moshimo.com/af/c/click?a_id=5841072&p_id=6030&pc_id=16902&pl_id=96277\" rel=\"nofollow sponsored\">bioodor for BELOVED PETを見る →</a>\n</div>\n\n## こんな場合は動物病院へ相談を\n\nおしっこの変化は、"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-7",
+    "slug": "rougan-rouneko-sosou-taisaku",
+    "query": "(案件の掲載。検索語は狙わない)",
+    "reason": "企画室 2027-01-02 の決定1。読者の悩みとずれる無料撮影会を、提携中の消臭剤に差し替える",
+    "changes": [
+      {
+        "file": "src/posts/rougan-rouneko-sosou-taisaku.md",
+        "old": "## 元気なうちに、思い出も残しておく\n\n粗相が増えてきたというのは、シニア期特有の変化のひとつです。対策グッズで日々を整えつつ、こうしたタイミングで「今の姿を形に残しておく」ことを考える飼い主さんも増えています。\n\n全国のホームセンターやペットショップで開催されている無料のペット撮影会では、プロカメラマンによる撮影に加え、事前予約特典として撮影写真を使ったキーホルダーがもらえます。参加は無料なので、気になる方は近くの開催店舗を調べてみてください。\n\n<div class=\"cta-box\">\n<strong>思い出づくりに:</strong> プロカメラマンによる無料ペット撮影会(全国開催・事前予約特典あり)\n<br><a class=\"button\" href=\"https://af.moshimo.com/af/c/click?a_id=5796455&p_id=6904&pc_id=19733&pl_id=87584\" rel=\"nofollow sponsored\">開催店舗を探す →</a>\n</div>",
+        "new": "## 片付けたあとに、においが残るとき\n\n粗相のあとは、できるだけ早く水分を吸い取り、汚れを落とすことが先です。床やラグの掃除の手順は、[老犬・老猫のおしっこが床やラグにしみてニオイが残るときに]({{ '/posts/rougan-rouneko-oshikko-yuka-souji/' | url }})で紹介しています。\n\n汚れを落としたあとも寝床や布のにおいが気になるときは、微生物由来の技術を使った「バイオ消臭剤」という選択肢もあります。「bioodor for BELOVED PET」は、犬猫の排泄臭や獣臭を想定した製品で、ペットのベッドや毛布、トイレまわりに使えるとされています。ここでは販売元が公開している情報をもとに紹介します。ペットの体には使わず、スプレーした場所は十分に乾かしてからペットを戻しましょう。\n\n<div class=\"cta-box\">\n<strong>汚れを落としたあとのにおいに:</strong> 犬猫の排泄臭・獣臭を想定したバイオ消臭剤。体ではなく、布製品や空間に使う。\n<br><a class=\"button\" href=\"https://af.moshimo.com/af/c/click?a_id=5841072&p_id=6030&pc_id=16902&pl_id=96277\" rel=\"nofollow sponsored\">bioodor for BELOVED PETを見る →</a>\n</div>"
+      }
+    ]
+  }
+]
