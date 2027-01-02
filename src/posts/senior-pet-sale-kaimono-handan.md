@@ -13,13 +13,7 @@ publishAt: "2026-10-06T09:00:00+09:00"
 
 この記事では、シニア犬猫まわりのグッズを「使い切る前提の消耗品」と「その子の体に合わせて選ぶもの」に分けて、どちらをセールで買い、どちらを急がない方がよいかという判断の軸を整理します。
 
-{% if campaign.phase %}
-<div class="campaign-note">
-<span class="campaign-note-head">開催予定のセールについて</span>
-{{ campaign.name }}が{{ campaign.window }}に開催されると案内されています。対象商品や値引きの内容は商品ごとに異なり、期間中も変動します。価格・在庫・対象かどうかは、購入前にAmazonの商品ページでご確認ください。
-<span class="campaign-note-meta">日程は{{ campaign.asOf }}時点でAmazonが公表している情報です。</span>
-</div>
-{% endif %}
+{% include "campaign-note.njk" %}
 
 ## セールが買い時になりやすいもの:使い切る前提の消耗品
 

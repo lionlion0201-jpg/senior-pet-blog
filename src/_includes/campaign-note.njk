@@ -1,0 +1,8 @@
+{% if campaign.phase %}
+<div class="campaign-note" data-campaign-end="{{ campaign.end }}">
+<span class="campaign-note-head">セールの開催期間について</span>
+{{ campaign.name }}の開催期間は{{ campaign.window }}と案内されています。対象商品や値引きの内容は商品ごとに異なり、ペット用品が対象とは限りません。価格・在庫・対象かどうかは、購入前にAmazonの商品ページでご確認ください。
+<span class="campaign-note-meta">日程は{{ campaign.asOf }}時点で案内されている情報です。</span>
+</div>
+<script>document.querySelectorAll('[data-campaign-end]').forEach(function(e){if(Date.now()>new Date(e.getAttribute('data-campaign-end')).getTime())e.remove();});</script>
+{% endif %}

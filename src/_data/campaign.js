@@ -12,7 +12,7 @@
  *
  * 手で消す運用にすると必ず消し忘れる。記事側には
  *
- *   {% if campaign.phase %} ...告知... {% endif %}
+ *   {% include "campaign-note.njk" %}  (中身は {% if campaign.phase %} で囲んだ告知)
  *
  * と書いておき、期間の判定はここ1か所だけで行う。
  * deploy.yml が毎日09:00 JSTに再ビルドするので、終了翌朝には自動で消える。
@@ -35,6 +35,19 @@ const CAMPAIGNS = [
     window: "10月13日(先行セール)〜10月19日",
     // 日程の出典を明示するための「いつ時点の情報か」
     asOf: "2026年9月29日",
+  },
+  {
+    id: "hatsuuri-2027",
+    name: "Amazonの初売り",
+    // 出典: https://www.watch.impress.co.jp/docs/news/2168136.html (2026-12-27公開)
+    earlyStart: "2027-01-03T09:00:00+09:00",
+    start: "2027-01-03T09:00:00+09:00",
+    // 終了直後の再ビルドは deploy.yml の 1/8 00:05 JST。遅れた場合も
+    // campaign-note.njk のスクリプトが閲覧時に消す
+    end: "2027-01-07T23:59:59+09:00",
+    teaseFrom: "2027-01-02T00:00:00+09:00",
+    window: "1月3日9時〜1月7日23時59分",
+    asOf: "2026年12月27日",
   },
 ];
 

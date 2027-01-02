@@ -13,6 +13,13 @@ publishAt: "2026-11-29T09:00:00+09:00"
 
 キャリーバッグやペットカートそのものの選び方は、[老犬・老猫の通院キャリーの選び方]({{ '/posts/senior-pet-tsuuin-carry-erabikata/' | url }})で比較しています。この記事では、今使っているキャリーに「冬の寒さ対策」を足すことに絞ります。
 
+<div class="cta-box">
+<strong>キャリー用の防寒カバーをお探しの方へ:</strong> 今のキャリーの大きさに合い、空気の通り道があるものが目安です。詳しい選び方は、この下で順に紹介します。
+<br><a class="button" href="https://www.amazon.co.jp/s?k=ペット+キャリー+防寒カバー&tag=seniorpet-22" rel="nofollow sponsored">キャリー用防寒カバーをAmazonで探す →</a>
+</div>
+
+{% include "campaign-note.njk" %}
+
 ## なぜシニア期は冬の通院で冷えやすいのか
 
 一般的に、シニア期の犬猫は次のような理由で、外出中の寒さの影響を受けやすいと言われています。

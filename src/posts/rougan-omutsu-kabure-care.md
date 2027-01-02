@@ -14,6 +14,13 @@ updated: 2027-01-02
 
 おむつそのものの選び方や、防水シーツとの使い分けは[老犬・老猫の粗相対策|防水シーツとおむつ、うちの子に合うのはどっち]({{ '/posts/rougan-rouneko-sosou-taisaku/' | url }})で紹介しています。
 
+<div class="cta-box">
+<strong>ペット用おしりふきをお探しの方へ:</strong> ペット用と明記された、刺激の少ない厚手のものが目安です。赤みやただれが続くときは、先に動物病院へ相談してください。詳しい選び方は、この下で順に紹介します。
+<br><a class="button" href="https://www.amazon.co.jp/s?k=ペット用+おしりふき+ノンアルコール&tag=seniorpet-22" rel="nofollow sponsored">ペット用おしりふきをAmazonで探す →</a>
+</div>
+
+{% include "campaign-note.njk" %}
+
 ## おむつかぶれが起きやすい理由
 
 一般的に、次のような条件が重なると、おむつの中の皮膚が荒れやすくなるとされています。
